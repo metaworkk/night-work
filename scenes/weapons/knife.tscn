@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/melee_weapon.gd" id="1_melee"]
+
+[node name="Knife" type="Node2D"]
+script = ExtResource("1_melee")
+weapon_name = "접이식 칼"
+range_px = 52.0
+arc_degrees = 85.0
+cooldown = 0.35
+swing_duration = 0.10
+weapon_color = Color(0.85, 0.88, 0.95, 1)
+line_thickness = 2.0

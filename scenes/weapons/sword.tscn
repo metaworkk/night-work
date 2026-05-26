@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/melee_weapon.gd" id="1_melee"]
+
+[node name="Sword" type="Node2D"]
+script = ExtResource("1_melee")
+weapon_name = "검"
+range_px = 80.0
+arc_degrees = 105.0
+cooldown = 0.52
+swing_duration = 0.14
+weapon_color = Color(0.65, 0.82, 1.0, 1)
+line_thickness = 3.2

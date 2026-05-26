@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ranged_weapon.gd" id="1_ranged"]
+
+[node name="SMG" type="Node2D"]
+script = ExtResource("1_ranged")
+weapon_name = "SMG"
+ammo_max = 30
+fire_rate = 0.09
+reload_time = 2.0
+bullets_per_shot = 1
+spread_angle = 0.07
+gun_length = 28.0
+gun_color = Color(0.38, 0.38, 0.42, 1)

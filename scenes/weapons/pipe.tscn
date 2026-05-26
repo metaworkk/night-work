@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/melee_weapon.gd" id="1_melee"]
+
+[node name="Pipe" type="Node2D"]
+script = ExtResource("1_melee")
+weapon_name = "파이프"
+range_px = 64.0
+arc_degrees = 118.0
+cooldown = 0.68
+swing_duration = 0.19
+weapon_color = Color(0.58, 0.58, 0.58, 1)
+line_thickness = 5.0

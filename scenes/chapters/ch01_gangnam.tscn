@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[node name="Ch01_Gangnam" type="Node2D"]
+
+[node name="Rooms" type="Node2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]

@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ranged_weapon.gd" id="1_ranged"]
+
+[node name="Shotgun" type="Node2D"]
+script = ExtResource("1_ranged")
+weapon_name = "샷건"
+ammo_max = 2
+fire_rate = 1.1
+reload_time = 2.2
+bullets_per_shot = 6
+spread_angle = 0.28
+gun_length = 26.0
+gun_color = Color(0.55, 0.42, 0.28, 1)
